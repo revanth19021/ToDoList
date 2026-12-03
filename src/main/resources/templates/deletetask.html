@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Task</title>
+</head>
+<body>
+
+    <h1>Delete Task</h1>
+
+    <a href="/mainpage">Back to Dashboard</a>
+
+    <hr>
+
+    <form action="/deletetask" method="post">
+
+        <label>Enter Task ID:</label>
+        <input type="number" name="task_id" required>
+
+        <br><br>
+         <label>User ID:</label>
+        <input type="number" name="user_id" required>
+
+        <br><br>
+
+        <button type="submit">Delete Task</button>
+
+    </form>
+
+</body>
+</html>
